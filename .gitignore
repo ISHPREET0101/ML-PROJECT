@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.python_packages/
+.jupyter/
+.ipython/
+.DS_Store
+Thumbs.db
+
+# Raw source dataset is intentionally not published.
+archive/*.csv
+outputs/customer_segments.csv
